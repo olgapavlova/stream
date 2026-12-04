@@ -1,6 +1,10 @@
+<img width="3840" height="2160" alt="2026-12-04" src="https://github.com/user-attachments/assets/2f2aea60-533d-4804-bd87-b1928f9e2a9b" />
+
+Youtube-запись от `2026-12-04`: https://youtu.be/CTVaq-rcJ-s
 # Командуй своим IoT-реле через UART и HTTP
 
-![[IMG_4566.jpeg]]
+<img width="4032" height="3024" alt="IMG_4566" src="https://github.com/user-attachments/assets/55eecdd7-d292-4b9a-accc-bd9c96365f55" />
+
 
 ## Зайдём через служебный вход
 ###### Обнаружим сам переходник USB-UART
@@ -169,9 +173,8 @@ esptool --chip esp8266 image-info user1.bin
 
 ## А если хочется пойти?
 
-```horizontal
-![[Pasted image 20261204191057.png]]
----
+<img width="511" height="720" alt="Pasted image 20261204191057" src="https://github.com/user-attachments/assets/101ea574-b225-442b-86ab-5aaff83cad73" />
+
 ### «[Реверс-инжиниринг встраиваемых систем](https://olgpv.me/to/reversen)», Алексей Усанов, 2023 год
 - Ещё пойди купи, всё время исчезает из продажи
 - «Недорогое устройство» — это примерно 500$ :-)
@@ -183,7 +186,6 @@ esptool --chip esp8266 image-info user1.bin
 > А понятно сильно не везде. \
 > https://olgpv.me/to/reversen
 
-```
 
 ## Давайте ближе к программированию
 
