@@ -1,8 +1,8 @@
 ![2025-01-31](https://github.com/user-attachments/assets/4a4c0fc4-203b-446e-9962-cafdb6124b42)
 
-Youtube-запись прямого эфира: https://youtu.be/uakAypiG7Zo ```2025-01-31```
+Youtube-запись от `2025-01-31`: https://youtu.be/uakAypiG7Zo
 
-# Как работает и не работает обобщённый указатель void * в языке C (Си)
+# Как работает и не работает обобщённый указатель void * в C
 
 ## Что для нас значит «обобщать»?
 

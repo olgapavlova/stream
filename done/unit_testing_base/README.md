@@ -1,5 +1,8 @@
 ![1](https://github.com/user-attachments/assets/538f54ef-8e71-4f39-8002-46b3d23b2263)
-# Основы модульного тестирования на C • Check framework
+
+Youtube-запись от `2024-11-22`: https://youtu.be/BtfshpYmdTg
+
+# Основы модульного тестирования и BDD
 Материалы к стриму 2024-11-22.
 > [Запись на Youtube](https://youtu.be/BtfshpYmdTg?si=r-IJgWdnELGKizur) (1,5 часа; можно включать ускоренную).
 

@@ -6,3 +6,4 @@ l
 .vscode
 *.hex
 *.out
+.DS_Store

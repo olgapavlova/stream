@@ -2,7 +2,7 @@
 
 Youtube-запись от `2025-11-28`: https://youtu.be/7wFTs3PLx8U
 
-# Анонс двух книг
+# Что сейчас важно понимать, чтобы начать работать программистом?
 
 ## Та, что уже `есть`
 ![cover](https://github.com/user-attachments/assets/ddae5f99-c354-4ff4-ac0d-20adbce4f901)

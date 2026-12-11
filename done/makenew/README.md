@@ -1,8 +1,8 @@
 <img width="1280" height="720" alt="2025-07-04-2" src="https://github.com/user-attachments/assets/4f0d96c1-f792-406b-a8a3-465c7dbbdfa5" />
 
-Youtube-запись от `2025-07-04`: https://youtu.be/zUNq2oYcMx4
+Youtube-запись от `2025-06-27`: https://youtu.be/zUNq2oYcMx4
 
-# Makefile для новичков: пара приёмов и общий настрой использования
+# Makefile для новичков — пара приёмов и общий настрой использования в небольших C-проектах
 
 ## Компилируем разный код с «именем» `module`
 

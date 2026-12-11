@@ -3,7 +3,7 @@
 
 Youtube-запись от `2025-05-30`: https://youtu.be/U1_JgNiSZs8
 
-# USB HID • Реализация через LUFA
+# Сделаем USB HID через LUFA
 
 ## План на сегодня
 

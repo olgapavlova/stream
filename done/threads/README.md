@@ -1,9 +1,9 @@
 
 ![2025-03-21](https://github.com/user-attachments/assets/06c1c161-6ff5-4ca3-86e7-f67c9251c673)
 
-Youtube-запись лекции от ```2025-03-21```: https://youtu.be/DetO0YF-DqE
+Youtube-запись от `2025-03-21`: https://youtu.be/DetO0YF-DqE
 
-# Самое-самое начало многопоточности
+# Многопоточность в C. Самое-самое начало
 
 ## Мы на базаре!
 👾 Или даже где похуже

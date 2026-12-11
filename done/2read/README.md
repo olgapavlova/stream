@@ -2,7 +2,7 @@
 
 Youtube-запись от `2026-04-17`: https://youtu.be/j7RmxV_k0xE
 
-# Новые книжки на почитать
+# Планы чтения на полгода — C, фундаментальное, жизненное
 1. Advanced Topics in C — Noel Kalicharan [2013]
 1. Art of Concurrency — Clay Breshears [2009] 
 1. Bare-Metal Embedded C Programming — Israel Gbati [2024]

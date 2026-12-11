@@ -3,6 +3,8 @@ Youtube-запись от `2025-11-21`: https://youtu.be/spd1dQpZXus
 
 <img width="1000" height="780" alt="stream-robodog" src="https://github.com/user-attachments/assets/97d8d6e0-cef5-48a4-a078-b518c1e45497" />
 
+# Как разобраться в IT-документации к непонятному? Приёмы и подходы
+
 # Внезапно Linux не смог
 > [!WARNING]
 > Шок-контент.

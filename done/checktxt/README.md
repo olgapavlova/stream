@@ -1,8 +1,8 @@
 <img width="1280" height="720" alt="2025-08-29" src="https://github.com/user-attachments/assets/7253c56a-ae31-4a5f-bc00-d75df0e6d13b" />
 
-# Библиотека <check.h>: как и зачем хранить тестовые данные во внешних файлах
-
 Youtube-запись от `2025-08-29`: https://youtu.be/8Dk4LqKWrg0
+
+# Библиотека check.h — как и зачем хранить тестовые данные во внешних файлах
 
 ## …на чём мы остановились?
 

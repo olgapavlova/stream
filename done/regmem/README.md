@@ -1,6 +1,6 @@
 ![2025-02-21](https://github.com/user-attachments/assets/95c7a3f4-da09-4bb6-91fd-2e878a9fe738)
 
-Youtube-запись лекции от ```2025-02-21```: https://youtu.be/X5T-TjR1QnA
+Youtube-запись от `2025-02-21`: https://youtu.be/X5T-TjR1QnA
 
 # Менеджер динамической памяти для небольших проектов на C
 

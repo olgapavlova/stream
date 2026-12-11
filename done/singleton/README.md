@@ -1,9 +1,9 @@
 
 ![2025-02-14](https://github.com/user-attachments/assets/ae9da35b-1e0d-4f71-88b7-e472d8eac3dd)
 
-# (Анти)паттерн Singleton в C (Си)
+Youtube-запись от `2025-02-14`: https://youtu.be/l__Somx2Zes
 
-Youtube-запись лекции: https://youtu.be/l__Somx2Zes ```2025-02-14```
+# (Анти)паттерн Singleton в C
 
 ## Хотим…
 

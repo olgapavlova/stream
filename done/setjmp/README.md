@@ -1,8 +1,8 @@
 ![2025-03-07](https://github.com/user-attachments/assets/b0bd84a2-8618-44bd-a7f7-9a3a215481ae)
 
-Youtube-запись лекции от ```2025-03-07```: https://youtu.be/dYg2zZPXJTE
+Youtube-запись от `2025-03-07`: https://youtu.be/dYg2zZPXJTE
 
-# Механизм setjmp()/longjmp()
+# Безусловные переходы setjmp()／longjmp(), или goto() в C по взрослому
 
 ## …но сначала про системное программирование
 

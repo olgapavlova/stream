@@ -1,9 +1,9 @@
 
 ![2025-03-14](https://github.com/user-attachments/assets/5563d29f-042d-441f-8b7b-b109f3c27f32)
 
-Youtube-запись лекции от ```2025-03-14```: https://youtu.be/XxHtIcfYNqM
+Youtube-запись от `2025-03-14`: https://youtu.be/XxHtIcfYNqM
 
-# Роль побитовых операций в программах на C
+# Роль побитовых операций в низкоуровневом C
 
 ## 30 = 16 + 8 + 4 + 2 = 00011110
 

@@ -2,7 +2,7 @@
 
 Youtube-запись от `2026-09-11`: https://youtu.be/psPtKPWm0ts
 
-# Графики как способ не сойти с ума
+# Графики в терминале как способ не сойти с ума
 
 ###### Ссылки
  - Инструкция «Подключаем датчик влажности HTS221» ([1](https://narodstream.ru/stm-urok-55-datchik-vlazhnosti-hts221-chast-1/) • [2](https://narodstream.ru/stm-urok-55-datchik-vlazhnosti-hts221-chast-2/))

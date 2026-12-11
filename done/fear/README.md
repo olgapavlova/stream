@@ -1,8 +1,8 @@
 <img width="1280" height="720" alt="2025-12-26-2" src="https://github.com/user-attachments/assets/e906b876-65f6-4007-8234-5e9f979f3b25" />
 
-Youtube-запись от `2026-12-26`: https://youtu.be/AIKYXFIRIkI
+Youtube-запись от `2025-12-26`: https://youtu.be/AIKYXFIRIkI
 
-# Разговор с теми, кто боится программирования
+# Боитесь программировать? Бойтесь. Но программируйте
 ```mermaid
 flowchart LR
 dev([Программирование]):::red

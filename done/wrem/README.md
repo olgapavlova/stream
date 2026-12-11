@@ -1,9 +1,9 @@
 
 <img width="1280" height="720" alt="2025-08-01" src="https://github.com/user-attachments/assets/8518856f-5bf8-4a92-9fb5-94763c56e515" />
 
-# Крохотный конечный автомат на ATtiny13A и C
-
 Youtube-запись от `2025-08-01`: https://youtu.be/EJmQKRU_cpw
+
+# Крохотный конечный автомат на ATtiny13a и C
 
 ## Напоминает, когда пора пить
 

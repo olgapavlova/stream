@@ -3,7 +3,7 @@
 
 Youtube-запись от `2026-08-07`: https://youtu.be/hj6hgjaLkJc
 
-# MCP без LLM через CLI на примере ESP-IDF
+# MCP-сервер на пальцах и утилитах командной строки
 
 ## В ESP-IDF подвезли новости
 

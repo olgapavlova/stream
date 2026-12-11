@@ -1,6 +1,6 @@
 ![2025-05-23](https://github.com/user-attachments/assets/f23c1f59-969b-436f-9e88-19afae1abaf0)
 
-Youtube-запись от `2025-05-23`: https://youtu.be/r0vElts5pb0?si=86Cy-_o2rLQ0i6cF
+Youtube-запись от `2025-05-23`: https://youtu.be/r0vElts5pb0
 
 # USB HID + запуск хоть чего-то на разных микроконтроллерах
 # План прежний: прикинуться клавиатурой

@@ -2,7 +2,7 @@
 
 Youtube-запись от `2026-07-17`: https://youtu.be/Ghfi19QcI1c
 
-# CirquitPython для прототипов на плате с nRF
+# CirquitPython для прототипов на плате с nRF52840
 
 > [!TIP]
 > Не все микроконтроллеры одинаково полезны

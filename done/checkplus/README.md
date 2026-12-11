@@ -1,9 +1,9 @@
 
 ![2024-12-20](https://github.com/user-attachments/assets/f64d59ac-6fd0-4235-8501-f9f319c2d996)
 
-> [Youtube-запись лекции](https://youtu.be/vjS_GfdQ-wU) ```2024-12-20```
+Youtube-запись от `2024-12-20`: https://youtu.be/vjS_GfdQ-wU
 
-# Продвинутые техники и конкретные приёмы работы в <check.h>
+# Продвинутые техники и конкретные приёмы работы в check.h
 
 * https://libcheck.github.io/check/doc/check_html/check_toc.html#SEC_Contents
 * https://www.throwtheswitch.org/

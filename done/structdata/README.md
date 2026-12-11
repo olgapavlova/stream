@@ -1,8 +1,8 @@
 ![2025-02-28](https://github.com/user-attachments/assets/8e4f008e-7681-429a-a0f8-32d5a44f4586)
 
-Youtube-запись лекции от ```2025-02-28```: https://youtu.be/s84SIS6sWA0
+Youtube-запись от `2025-02-28`: https://youtu.be/s84SIS6sWA0
 
-# Структуры данных для себя, любимых
+# Структуры данных в C для себя, любимых
 
 Начнём сразу с примера
 

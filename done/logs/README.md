@@ -1,7 +1,9 @@
 ![2024-12-13](https://github.com/user-attachments/assets/736899c2-94b2-4d64-b5ba-cf9880fd901a)
+
+Youtube-запись от `2024-12-13`: https://youtu.be/Q9rpaDLwE-g
+
 # Логирование в небольших проектах на C
 Стрим 2024-12-13.
-Youtube-запись: https://youtu.be/Q9rpaDLwE-g?si=SMwA7a0DZnSLeG7w
 
 ### Логи как этап проектирования системы
 

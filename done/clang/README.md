@@ -1,7 +1,7 @@
 
-Youtube-запись от 2026-05-08: https://youtu.be/uB1SZtYQ2Ws
+Youtube-запись от `2026-05-08`: https://youtu.be/uB1SZtYQ2Ws
 
-# Clang vs GCC — найди 10 отличий
+# Беспомощность IDE и информационная открытость Clang в действии
 
 ### Apple по уши в Clang
 ###### Clang очень хорошо маскируется

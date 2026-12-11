@@ -1,7 +1,7 @@
 
 Youtube-запись от `2026-05-15`: https://youtu.be/c9pLgg0w488
 
-# Используем C для обращений к LLM?!
+# Используем C для исследования LLM-мира — начнём с токенизации
 <img width="575" height="363" alt="stream-monkey" src="https://github.com/user-attachments/assets/255d6f19-14e9-46fd-b32b-e81bacef6c00" />
 
 ## Что мы видим

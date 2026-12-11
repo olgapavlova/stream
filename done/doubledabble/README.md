@@ -1,8 +1,8 @@
 <img width="1280" height="720" alt="2025-08-22" src="https://github.com/user-attachments/assets/3e9b7e7f-c60f-44a2-9044-a3ef474fc5b4" />
 
-# Разбираем алгорифм Double Dabble своими руками
-
 Youtube-запись от `2025-08-22`: https://youtu.be/UOZffQWHNWo
+
+# Разбираем алгорифм Double Dabble своими руками
 
 ### Важный неважный disclaimer
 

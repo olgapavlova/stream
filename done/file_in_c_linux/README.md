@@ -1,5 +1,7 @@
 ![02-cover](https://github.com/user-attachments/assets/061262e2-9d60-453c-9f85-8bc132a147aa)
 
+Youtube-запись от `2024-11-29`: https://youtu.be/W86H9NbHVqA
+
 # Нюансы работы с файлами в C и Linux
 Материалы к стриму 2024-11-29.
 > [Запись на Youtube](https://youtu.be/W86H9NbHVqA?si=uhbu7YjIQgPreip7) (1 час 10 минут)

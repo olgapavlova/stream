@@ -1,7 +1,8 @@
 ![2024-12-06-round](https://github.com/user-attachments/assets/1f9f97de-4f9f-4401-a45f-a2f4d8806464)
 
-# Отладчики в C • GDB—LLDB—…
-Запись стрима на Youtube: https://youtu.be/r6RMf5hXGbU
+Youtube-запись от `2024-12-06`: https://youtu.be/r6RMf5hXGbU
+
+# Использование отладчиков gdb—lldb в проектах на языке C
 
 ## Идея в целом
 

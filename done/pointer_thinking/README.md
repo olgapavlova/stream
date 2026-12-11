@@ -1,8 +1,8 @@
 ![2025-01-24_C_Pointers_Pleasure](https://github.com/user-attachments/assets/9fea2be2-d37f-4106-9295-e0245d436a2f)
 
-Youtube-запись лекции: https://youtu.be/jPyvR80eX-M ```2025-01-24```
+Youtube-запись от `2025-01-24`: https://youtu.be/jPyvR80eX-M
 
-# Практикуем мышление указателями
+# Практикуем мышление указателями в C
 
 ### Как принято думать про указатели
 

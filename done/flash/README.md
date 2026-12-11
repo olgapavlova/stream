@@ -2,7 +2,7 @@
 
 Youtube-запись от `2026-03-13`: https://youtu.be/fu_Bp8TxIzE
 
-# SPI — не так уж много проводочков
+# SPI-интерфейс в разрезе и медленно
 
 ![IMG_0745](https://github.com/user-attachments/assets/0b76f9bd-6fe7-4428-862c-826add4df591)
 

@@ -3,7 +3,7 @@
 
 Youtube-запись от `2025-10-03`: https://youtu.be/lAGk64EB0yA
 
-# Расшифровываем WiFi-логи
+# M5 Cardputer собрал, а мы анализируем логи WiFi
 
 ```
 ts_us,channel,len,rssi,mac_hash,eapol,head

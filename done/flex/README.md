@@ -1,8 +1,8 @@
 <img width="1280" height="720" alt="2025-09-05" src="https://github.com/user-attachments/assets/a2940b9f-b89b-4e95-99cc-55b2f4c6195d" />
 
-# Flex — генератор сканеров текста (лексических анализаторов)
-
 Youtube-запись от `2025-09-05`: https://youtu.be/RUsgBfP-BvQ
+
+# Используем Flex — генератор лексических анализаторов на C
 
 ## Чем занят лексический анализатор?
 

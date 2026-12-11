@@ -1,7 +1,7 @@
 <img width="3840" height="2160" alt="2026-12-04" src="https://github.com/user-attachments/assets/2f2aea60-533d-4804-bd87-b1928f9e2a9b" />
 
 Youtube-запись от `2026-12-04`: https://youtu.be/CTVaq-rcJ-s
-# Командуй своим IoT-реле через UART и HTTP
+# Через UART и HTTP заходим в кишочки Интернета вещей
 
 <img width="4032" height="3024" alt="IMG_4566" src="https://github.com/user-attachments/assets/55eecdd7-d292-4b9a-accc-bd9c96365f55" />
 
